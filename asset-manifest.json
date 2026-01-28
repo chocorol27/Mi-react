@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Mi-react/static/css/main.924823e5.css",
+    "main.js": "/Mi-react/static/js/main.31212235.js",
+    "static/js/453.2ef08083.chunk.js": "/Mi-react/static/js/453.2ef08083.chunk.js",
+    "static/media/logito.jpeg": "/Mi-react/static/media/logito.c96dfafe9a1783a601a0.jpeg",
+    "index.html": "/Mi-react/index.html",
+    "main.924823e5.css.map": "/Mi-react/static/css/main.924823e5.css.map",
+    "main.31212235.js.map": "/Mi-react/static/js/main.31212235.js.map",
+    "453.2ef08083.chunk.js.map": "/Mi-react/static/js/453.2ef08083.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.924823e5.css",
+    "static/js/main.31212235.js"
+  ]
+}
